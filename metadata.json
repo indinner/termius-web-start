@@ -1,0 +1,7 @@
+{
+  "name": "Termius 风格起始页",
+  "description": "一个高性能、以 CLI 为中心的浏览器起始页，仿 Termius 风格设计。具备智能 URL/搜索检测、系统状态显示和终端导航功能。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
